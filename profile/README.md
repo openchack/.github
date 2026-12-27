@@ -1,4 +1,4 @@
-<a href="https://openchack.com/"><img src="https://openchack.com/brand/openchack-logo.svg#gh-light-mode-only" height="48" alt="openchack"><img src="https://openchack.com/brand/openchack-logo-dark.svg#gh-dark-mode-only" height="48" alt="openchack"></a>
+<a href="https://openchack.com/"><img src="openchack-logo.svg" height="48" alt="openchack"></a>
 
 A *chack* (Malayalam for sack) of open-source tools, made to give back to the
 community whose tools we grew up on.

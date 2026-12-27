@@ -1,0 +1,48 @@
+name: Feature request
+description: Propose a new feature or a change in behaviour, written as a Gherkin spec.
+labels: [enhancement]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for the idea. openchack features start with a failing test, so a
+        request describes the behaviour you want as a Gherkin spec: what someone
+        does, and what they should see. It becomes the first test when the
+        feature is built. Not sure yet? Ask in
+        [Q&A](https://github.com/openchack/xscan/discussions/categories/q-a) first.
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem
+      description: What can't you do today, or what goes wrong? Who runs into it?
+      placeholder: A scan of namespaced managed resources passes silently, because no rule matches their API group.
+    validations:
+      required: true
+  - type: textarea
+    id: spec
+    attributes:
+      label: Spec (Gherkin)
+      description: One Feature with a Scenario per behaviour. Include a scenario for what should not happen too.
+      render: gherkin
+      value: |
+        Feature: <short name>
+          As a <who>
+          I want <what>
+          So that <why>
+
+          Scenario: <the main case>
+            Given <starting state>
+            When <action>
+            Then <what they see>
+
+          Scenario: <a case that should not trigger it>
+            Given <starting state>
+            When <action>
+            Then <what they see>
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives and notes
+      description: Other ways to solve it, workarounds you use today, links.
